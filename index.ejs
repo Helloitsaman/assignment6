@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Joke Generator</title>
+</head>
+<body>
+
+  <form method="POST" action="/">
+    <input type="text" name="name" placeholder="Enter your name" required>
+    <button type="submit">Get Joke</button>
+  </form>
+
+  <% if (joke) { %>
+    <h2><%= joke %></h2>
+  <% } %>
+
+</body>
+</html>
